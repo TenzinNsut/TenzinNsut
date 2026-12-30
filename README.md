@@ -7,10 +7,6 @@
 </h3>
 
 
-<!-- <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?lines=Domains;ML%20DeepLearning%20Front-End%20&Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&size=22&pause=1000"></a>
-</p> -->
-
 
 
 
@@ -29,10 +25,7 @@
 </p> -->
 
 Hi, I’m Tenzin.
-**`📫 How to reach me`**
-<!-- <p>📺 Get YouTube Cards for your profile at <a href="https://itenzin.herokuapp.com/">Portfolio Website</a></p>
- -->
-<!-- <a class="Link--primary" href="mailto:besg4u@gmail.com">mail me</a> -->
+
 [<img src="https://custom-icon-badges.demolab.com/badge/-PortfolioWebsite-crimson?style=for-the-badge&logo=video&logoColor=white" target=_blank/>](https://itenzin.vercel.app/)
 
 <!-- Social icons section -->
